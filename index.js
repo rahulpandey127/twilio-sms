@@ -29,8 +29,8 @@ app.post("/send-sms", async (req, res) => {
     }
     let result = await client.messages.create({
       body: message,
-      from: phone, // From a valid Twilio number
-      to: userphone, // Text your number
+      from: phone, 
+      to: userphone, 
     });
     console.log(result);
 
